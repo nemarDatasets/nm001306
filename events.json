@@ -1,0 +1,34 @@
+{
+  "onset": {
+    "Description": "Pulse onset from recording start in synchronized 1000 Hz Vicon Lock Lab stream",
+    "Units": "s",
+    "LongName": "Event onset"
+  },
+  "duration": {
+    "Description": "Active button pulse duration",
+    "Units": "s",
+    "LongName": "Event duration"
+  },
+  "sample": {
+    "Description": "Zero-indexed sample index at 1000 Hz",
+    "LongName": "Event sample"
+  },
+  "value": {
+    "Description": "MNE-BIDS integer event code",
+    "LongName": "Event marker value",
+    "Levels": {
+      "1": "not documented upstream",
+      "2": "not documented upstream",
+      "3": "rough_segment_marker"
+    }
+  },
+  "trial_type": {
+    "Description": "Experimenter segmentation / fault remote button pulse from RecordingX_Buttons.csv",
+    "Levels": {
+      "error_marker": "Experimenter handheld remote pulse flagging an invalid/faulty trial execution",
+      "fine_segment_marker": "Experimenter handheld remote pulse marking individual activity repetition boundaries",
+      "rough_segment_marker": "Experimenter handheld remote pulse marking rough activity-sequence boundaries"
+    },
+    "LongName": "Event category"
+  }
+}

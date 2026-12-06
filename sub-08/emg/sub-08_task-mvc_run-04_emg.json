@@ -1,0 +1,23 @@
+{
+  "TaskName": "Maximum Voluntary Contraction Calibration",
+  "Manufacturer": "Cometa",
+  "PowerLineFrequency": 50,
+  "SamplingFrequency": 1000.0,
+  "SoftwareFilters": "n/a",
+  "RecordingDuration": 13.689,
+  "RecordingType": "continuous",
+  "EMGReference": "bipolar",
+  "EMGGround": "n/a",
+  "EMGPlacementScheme": "Other",
+  "EMGPlacementSchemeDescription": "Eight unilateral right lower-limb wireless Cometa Pico bipolar sEMG sensors placed per Hermens et al. (2000) SENIAM guidelines with Kendall H124SG disposable Ag/AgCl electrodes.",
+  "EEGChannelCount": 0,
+  "EOGChannelCount": 0,
+  "ECGChannelCount": 0,
+  "EMGChannelCount": 8,
+  "MiscChannelCount": 0,
+  "TriggerChannelCount": 0,
+  "TaskDescription": "Standing isometric leg-pull maximum voluntary contraction targeting right biceps femoris and semitendinosus",
+  "ManufacturersModelName": "Pico EMG / Wave Plus (via Vicon Lock Lab)",
+  "HardwareFilters": "n/a",
+  "InstitutionName": "Vrije Universiteit Brussel (VUB), Brussels, Belgium"
+}

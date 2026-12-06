@@ -1,0 +1,21 @@
+{
+  "age": {
+    "Description": "Participant age at measurement (Table 2 of Baetens et al., 2026)",
+    "Units": "years"
+  },
+  "sex": {
+    "Description": "Participant biological sex",
+    "Levels": {
+      "M": "Male",
+      "F": "Female"
+    }
+  },
+  "height_m": {
+    "Description": "Standing body height",
+    "Units": "m"
+  },
+  "weight_kg": {
+    "Description": "Body mass",
+    "Units": "kg"
+  }
+}

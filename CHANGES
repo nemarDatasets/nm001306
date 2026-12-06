@@ -1,0 +1,2 @@
+1.0.0 2026-12-06
+  - Initial BIDS-EMG BDF conversion of continuous 1000 Hz 8-channel right-leg Cometa Pico sEMG recordings (locomotion + MVC calibration) across all 19 uncorrupted participants from Figshare Plus 10.25452/figshare.plus.30294658.v2.
