@@ -1,0 +1,89 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Robben Baetens": {
+      "orcid": "0000-0003-0699-4934"
+    },
+    "Tom Turcksin": {
+      "orcid": "0000-0002-4947-7091"
+    },
+    "Tom Verstraten": {
+      "orcid": "0000-0001-7398-5398"
+    },
+    "Amelie Chevalier": {},
+    "Mia Loccufier": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.25452/figshare.plus.30294658.v2",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1038/s41597-026-08739-2",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001306",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001306",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Kinematic, kinetic, EMG and pressure data for daily life locomotion activities",
+  "license": "CC0-1.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "emg"
+  ],
+  "resource_type_specific": "EMG Dataset",
+  "sizes": [
+    "1.85 GB (158 files)"
+  ],
+  "formats": [
+    ".bdf",
+    ".html",
+    ".json",
+    ".md",
+    ".tsv"
+  ],
+  "description": "This dataset contains continuous 1000 Hz surface electromyography (sEMG) recordings from eight right-leg muscles in 19 healthy young adults. Recordings span 23 daily-life locomotion activities, including walking at several speeds, jogging, stair and ramp negotiation, sit-to-stand transitions, squats, and disturbance conditions, plus four isometric maximum voluntary contraction calibration trials. The data are a BIDS-EMG conversion of a subset of the original multimodal locomotion dataset, which also includes kinematic, kinetic, and pressure data.",
+  "methods_description": "Eight wireless bipolar Cometa Pico sEMG sensors with Ag/AgCl electrodes were placed on the right leg following SENIAM guidelines (TA, GM, GL, VM, VL, RF, ST, BF). Signals were sampled at 1000 Hz through a Cometa Wave Plus receiver synchronized via Vicon Lock Lab. Amplified analog outputs were rescaled to skin-referred volts and exported as 24-bit BDF using MNE-BIDS, with experimenter segmentation and error pulses recorded alongside.",
+  "keywords": [
+    {
+      "term": "Electromyography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004576"
+    },
+    {
+      "term": "EMG"
+    },
+    {
+      "term": "Locomotion",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D008124"
+    },
+    {
+      "term": "Gait",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D005684"
+    },
+    {
+      "term": "lower limb"
+    },
+    {
+      "term": "maximum voluntary contraction"
+    },
+    {
+      "term": "daily life activities"
+    }
+  ],
+  "source_hash": "eb9dbef21bc6775526587c9c9397b9663eaa3304c775006cc34497da3ceb363b"
+}
