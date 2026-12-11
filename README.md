@@ -1,8 +1,8 @@
-# Kinematic, kinetic, EMG and pressure data for daily life locomotion activities
+# Right-leg surface EMG data with event and quality markers for daily life locomotion activities (EMG-only subset)
 
 ## Overview
 
-Continuous 1000 Hz 8-channel right-leg wireless surface electromyography (sEMG; Cometa Pico sensors with Cometa Wave Plus receiver synchronized via Vicon Lock Lab) across 23 daily-life locomotion activities (`task-locomotion`, `run-01`–`run-05`: level walking at multiple speeds, jogging, backward/circular/side-stepping gait, spot turns, standing, sitting, sit-to-stand/stand-to-sit, squats, calf raises, seated flexion-extension, stair ascent/descent, 10° ramp ascent/descent, carried-weight and obstacle disturbances, and smooth multi-activity transitions) plus 4 isometric maximum voluntary contraction calibration trials (`task-mvc`, `run-01`–`run-04`) from 19 healthy young adults (`sub-01`–`sub-16`, `sub-18`–`sub-20`), converted to 24-bit BIDS-EMG (`*.bdf`, `DatasetType = "raw"`) from Figshare Plus `10.25452/figshare.plus.30294658.v2` (`CC0-1.0`; Baetens et al., 2026, *Scientific Data*).
+Continuous 1000 Hz 8-channel right-leg wireless surface electromyography (sEMG; Cometa Pico sensors with Cometa Wave Plus receiver synchronized via Vicon Lock Lab) across 23 daily-life locomotion activities (`task-locomotion`, `run-01`–`run-05`: level walking at multiple speeds, jogging, backward/circular/side-stepping gait, spot turns, standing, sitting, sit-to-stand/stand-to-sit, squats, calf raises, seated flexion-extension, stair ascent/descent, 10° ramp ascent/descent, carried-weight and obstacle disturbances, and smooth multi-activity transitions) plus 4 isometric maximum voluntary contraction calibration trials (`task-mvc`, `run-01`–`run-04`) from 19 healthy young adults (`sub-01`–`sub-16`, `sub-18`–`sub-20`), converted to 24-bit BIDS-EMG (`*.bdf`, `DatasetType = "raw"`) from the multimodal Figshare Plus release *Kinematic, kinetic, EMG and pressure data for daily life locomotion activities* (`DOI: 10.25452/figshare.plus.30294658.v2`, Version 2, `CC0-1.0`; Baetens et al., 2026, *Scientific Data*). This NEMAR deposit distributes only the right-leg surface EMG subset with synchronized experimenter event and quality/error markers (156 BDF recordings, 22.97 hours, 8,554 events across 80 locomotion runs); kinematics, kinetics, and plantar pressure modalities remain upstream at `https://doi.org/10.25452/figshare.plus.30294658.v2`.
 
 ## Subset Scope and Repository Provenance
 
@@ -16,8 +16,8 @@ This NEMAR BIDS-EMG release converts the unsegmented continuous 1000 Hz raw sEMG
 ## Ethics and Source Links
 
 - **Ethics**: "Ethical approval for the data collection, processing and publication was granted by the medical ethics committee of the VUB (B.U.N. 143201941703, application 19–383). Each subject signed an informed consent form, agreeing to participate in the study. Participant consent explicitly included unrestricted public release of the shared files in an open-access repository." (`10.1038/s41597-026-08739-2`)
-- **Upstream Dataset**: https://plus.figshare.com/articles/dataset/Kinematic_kinetic_EMG_and_pressure_data_for_daily_life_locomotion_activities/30294658/2 (`doi:10.25452/figshare.plus.30294658.v2`, `CC0-1.0`)
-- **Companion Data Descriptor**: https://doi.org/10.1038/s41597-026-08739-2
+- **Upstream Dataset Citation**: Baetens, Robben; Turcksin, Tom; Loccufier, Mia; Chevalier, Amélie; Verstraten, Tom (2026). *Kinematic, kinetic, EMG and pressure data for daily life locomotion activities* (Version 2). Figshare Plus, `https://doi.org/10.25452/figshare.plus.30294658.v2` (`https://plus.figshare.com/articles/dataset/Kinematic_kinetic_EMG_and_pressure_data_for_daily_life_locomotion_activities/30294658/2`, `DOI: 10.25452/figshare.plus.30294658.v2`, `CC0-1.0`).
+- **Companion Data Descriptor**: Baetens et al. (2026), *Scientific Data*, `https://doi.org/10.1038/s41597-026-08739-2`
 
 ## Derivatives
 

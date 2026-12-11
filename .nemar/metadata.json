@@ -8,11 +8,11 @@
     "Tom Turcksin": {
       "orcid": "0000-0002-4947-7091"
     },
+    "Mia Loccufier": {},
+    "Amélie Chevalier": {},
     "Tom Verstraten": {
       "orcid": "0000-0001-7398-5398"
-    },
-    "Amelie Chevalier": {},
-    "Mia Loccufier": {}
+    }
   },
   "related_identifiers": [
     {
@@ -36,7 +36,7 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "Kinematic, kinetic, EMG and pressure data for daily life locomotion activities",
+  "title": "Right-leg surface EMG data with event and quality markers for daily life locomotion activities (EMG-only subset)",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "resource_type_general": "Dataset",
