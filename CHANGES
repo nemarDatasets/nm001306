@@ -1,5 +1,8 @@
+1.0.2	2026-12-20
+  - Bumped dataset metadata to Version 1.0.2, added the official NEMAR CC0-1.0 LICENSE, and documented whole-repository counts, layout, and identifier-screening results in README.md.
+
 1.0.1	2026-12-15
-  - Metadata-only revision answering NEMAR review UID 222413: updated Name, README.md heading, .nemar/metadata.json title, and NeuralReport title to "Right-leg surface EMG data with event and quality markers for daily life locomotion activities (EMG-only subset)" so the NEMAR title describes the right-leg surface EMG + event/quality markers subset rather than omitted kinematics, kinetics, and pressure.
+  - Metadata-only revision answering publication review findings: updated Name, README.md heading, .nemar/metadata.json title, and NeuralReport title to "Right-leg surface EMG data with event and quality markers for daily life locomotion activities (EMG-only subset)" so the NEMAR title describes the right-leg surface EMG + event/quality markers subset rather than omitted kinematics, kinetics, and pressure.
   - Retained the full original upstream title ("Kinematic, kinetic, EMG and pressure data for daily life locomotion activities") and exact versioned source DOI (10.25452/figshare.plus.30294658.v2, Version 2) in README.md and HowToAcknowledge, and aligned Authors order/spelling to the pinned Figshare Plus v2 creators.
   - Added .gitattributes so HTML, JSON, TSV, VHDR, VMRK, and Markdown/text metadata files stay in regular Git. No recordings changed.
 

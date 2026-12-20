@@ -17,7 +17,7 @@
       "CodeURL": "https://mne.tools/mne-bids/"
     }
   ],
-  "Version": "1.0.1",
+  "Version": "1.0.2",
   "EthicsApprovals": [
     "Ethical approval for the data collection, processing and publication was granted by the medical ethics committee of the VUB (B.U.N. 143201941703, application 19-383). Each subject signed an informed consent form, agreeing to participate in the study. Participant consent explicitly included unrestricted public release of the shared files in an open-access repository."
   ],
