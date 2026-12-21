@@ -1,5 +1,5 @@
 {
-  "Name": "Right-leg surface EMG data with event and quality markers for daily life locomotion activities (EMG-only subset)",
+  "Name": "Kinematic, kinetic, EMG and pressure data for daily life locomotion activities (EMG-only subset)",
   "BIDSVersion": "1.9.0",
   "DatasetType": "raw",
   "License": "CC0-1.0",
@@ -7,7 +7,7 @@
     "Robben Baetens",
     "Tom Turcksin",
     "Mia Loccufier",
-    "Amélie Chevalier",
+    "Am\u00e9lie Chevalier",
     "Tom Verstraten"
   ],
   "GeneratedBy": [
@@ -17,7 +17,7 @@
       "CodeURL": "https://mne.tools/mne-bids/"
     }
   ],
-  "Version": "1.0.2",
+  "Version": "1.0.4",
   "EthicsApprovals": [
     "Ethical approval for the data collection, processing and publication was granted by the medical ethics committee of the VUB (B.U.N. 143201941703, application 19-383). Each subject signed an informed consent form, agreeing to participate in the study. Participant consent explicitly included unrestricted public release of the shared files in an open-access repository."
   ],

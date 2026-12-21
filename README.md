@@ -1,4 +1,4 @@
-# Right-leg surface EMG data with event and quality markers for daily life locomotion activities (EMG-only subset)
+# Kinematic, kinetic, EMG and pressure data for daily life locomotion activities (EMG-only subset)
 
 ## Overview
 

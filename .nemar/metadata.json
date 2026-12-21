@@ -1,7 +1,7 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "Right-leg surface EMG data with event and quality markers for daily life locomotion activities (EMG-only subset)",
+  "title": "Kinematic, kinetic, EMG and pressure data for daily life locomotion activities (EMG-only subset)",
   "description": "This dataset provides continuous 1000 Hz, 8-channel right-leg surface electromyography (sEMG) recorded from 19 healthy young adults during 23 daily-life locomotion activities, including walking, jogging, stair and ramp negotiation, sit-to-stand transitions, squats and disturbance conditions. It also includes four isometric maximum voluntary contraction calibration trials per participant. The data are an EMG-only BIDS-EMG conversion of a larger multimodal Figshare Plus release, with synchronized experimenter event and quality/error markers.",
   "methods_description": "Eight wireless Cometa Pico sEMG sensors with Ag/AgCl electrodes were placed unilaterally on the right leg per SENIAM guidelines (TA, GM, GL, VM, VL, RF, ST, BF). Signals were received by a Cometa Wave Plus receiver synchronized via Vicon Lock Lab and sampled at 1000 Hz. Amplified analog outputs were scaled to microvolts and exported as 24-bit BDF files with MNE-BIDS. Experimenter segmentation and error pulses were converted to BIDS events.",
   "license": "CC0-1.0",

@@ -17,9 +17,9 @@
     "Description": "MNE-BIDS integer event code",
     "LongName": "Event marker value",
     "Levels": {
-      "1": "not documented upstream",
-      "2": "not documented upstream",
-      "3": "rough_segment_marker"
+      "1": "fine_segment_marker",
+      "2": "rough_segment_marker",
+      "3": "error_marker"
     }
   },
   "trial_type": {
