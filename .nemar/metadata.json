@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Kinematic, kinetic, EMG and pressure data for daily life locomotion activities (EMG-only subset)",
-  "description": "This dataset provides continuous right-leg surface EMG recordings with synchronized experimenter button markers from 19 participants performing a range of daily-life locomotion activities, including level gait, stairs, ramps, weighted sequences and activity transitions. It also includes maximum voluntary contraction trials. It is the EMG-only BIDS conversion of a larger multimodal release that also contains kinematics, kinetics and plantar pressure.",
-  "methods_description": "Eight Cometa Pico bipolar sensors recorded the right tibialis anterior, medial and lateral gastrocnemius, vastus medialis and lateralis, rectus femoris, semitendinosus and biceps femoris at 1000 Hz. A Cometa Wave Plus receiver was synchronized through Vicon Lock Lab. Data were stored as 24-bit BDF files, with button pulses marking fine segments, rough segments and errors. Each participant completed four MVC trials and up to five locomotion runs.",
+  "description": "A BIDS-formatted, EMG-only subset of a multimodal locomotion dataset containing continuous right-leg surface EMG from 19 participants. It includes 80 daily-life locomotion runs (level gait, stairs and ramps, added weight, transitions) and 76 maximum voluntary contraction trials, with synchronized experimenter button markers. Kinematics, kinetics and plantar pressure remain available in the source release.",
+  "methods_description": "Eight Cometa Pico bipolar sensors recorded surface EMG from right-leg muscles (tibialis anterior, medial and lateral gastrocnemius, vastus medialis and lateralis, rectus femoris, semitendinosus, biceps femoris) at 1000 Hz. The Cometa Wave Plus receiver was synchronized via Vicon Lock Lab. Raw recordings were converted to 24-bit BDF with events from button pulses marking fine segments, rough segments and errors.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -29,16 +29,20 @@
       "term": "EMG"
     },
     {
-      "term": "locomotion"
+      "term": "Locomotion",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D008124"
     },
     {
-      "term": "gait"
+      "term": "Gait",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D005684"
     },
     {
       "term": "maximum voluntary contraction"
     },
     {
-      "term": "lower limb"
+      "term": "lower limb muscles"
     }
   ],
   "related_identifiers": [
@@ -79,5 +83,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "3ab2a5c2eb3030a7d20d9c8d9396043169c23b840e8d3cdf4c8fc2d598adfed0"
+  "source_hash": "d0a27d3b814d82cad73584d80a22ec890d33bf3ded7cea7c3dcc65378f82739e"
 }
