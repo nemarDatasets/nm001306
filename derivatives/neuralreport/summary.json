@@ -2,7 +2,7 @@
   "qc_passed": true,
   "generated_at": "2026-12-26T02:15:28+00:00",
   "dataset_id": "nm001306",
-  "dataset_title": "Kinematic, kinetic, EMG and pressure data for daily life locomotion activities (EMG-only subset)",
+  "dataset_title": "Kinematic, kinetic, EMG and pressure data for daily life locomotion activities",
   "modality": "emg",
   "wrapper_class": "BidsEmg",
   "tier": "light",

@@ -1,6 +1,6 @@
 # NeuralReport Quality Control & Feasibility Report
 
-Automated signal quality and feasibility summary for `Kinematic, kinetic, EMG and pressure data for daily life locomotion activities (EMG-only subset)`.
+Automated signal quality and feasibility summary for `Kinematic, kinetic, EMG and pressure data for daily life locomotion activities`.
 
 - **QC Status**: PASSED
 - **Modality**: EMG
