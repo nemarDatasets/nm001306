@@ -7,7 +7,7 @@
   "wrapper_class": "BidsEmg",
   "tier": "light",
   "neuralreport_mode": "metadata_timeline_qc",
-  "route_note": "routed stimulus extractor unavailable (SpacyEmbedding requires optional package 'spacy' (not installed in .venv-neuroai)); falling back to metadata+timeline QC",
+  "route_note": "The stimulus extractor was unavailable. QC used recording metadata and timelines.",
   "n_subjects": 19,
   "n_recordings": 156,
   "n_recordings_discovered": 156,
