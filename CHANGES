@@ -1,3 +1,8 @@
+1.0.5	2026-12-26
+  - Clarified the EMG-only scope, run conditions, marker counts and duration in README.md.
+  - Quoted the Figshare Plus v2 ethics statement and documented participant_id.
+  - Set NeuralReport files to use regular Git.
+
 1.0.4	2026-12-21
   - Standardized event numeric value codes across all *_events.tsv tables and events.json (1=fine_segment_marker, 2=rough_segment_marker, 3=error_marker) and bumped Version to 1.0.4.
 
@@ -12,5 +17,5 @@
   - Retained the full original upstream title ("Kinematic, kinetic, EMG and pressure data for daily life locomotion activities") and exact versioned source DOI (10.25452/figshare.plus.30294658.v2, Version 2) in README.md and HowToAcknowledge, and aligned Authors order/spelling to the pinned Figshare Plus v2 creators.
   - Added .gitattributes so HTML, JSON, TSV, VHDR, VMRK, and Markdown/text metadata files stay in regular Git. No recordings changed.
 
-1.0.0 2026-12-06
+1.0.0	2026-12-06
   - Initial BIDS-EMG BDF conversion of continuous 1000 Hz 8-channel right-leg Cometa Pico sEMG recordings (locomotion + MVC calibration) across all 19 uncorrupted participants from Figshare Plus 10.25452/figshare.plus.30294658.v2.

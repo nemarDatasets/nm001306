@@ -1,4 +1,7 @@
 {
+  "participant_id": {
+    "Description": "Unique participant label shared by all runs from the same person."
+  },
   "age": {
     "Description": "Participant age at measurement (Table 2 of Baetens et al., 2026)",
     "Units": "years"
