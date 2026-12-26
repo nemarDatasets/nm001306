@@ -7,7 +7,7 @@
     "Robben Baetens",
     "Tom Turcksin",
     "Mia Loccufier",
-    "Am\u00e9lie Chevalier",
+    "Amélie Chevalier",
     "Tom Verstraten"
   ],
   "GeneratedBy": [
@@ -32,5 +32,6 @@
       "Version": "2"
     }
   ],
-  "HowToAcknowledge": "Please cite the Figshare Plus data release: Baetens, R., Turcksin, T., Loccufier, M., Chevalier, A., & Verstraten, T. (2026), \"Kinematic, kinetic, EMG and pressure data for daily life locomotion activities\", Version 2, Figshare Plus, https://doi.org/10.25452/figshare.plus.30294658.v2, and the companion data descriptor: Baetens et al. (2026), Scientific Data (https://doi.org/10.1038/s41597-026-08739-2)."
+  "HowToAcknowledge": "Please cite the Figshare Plus data release: Baetens, R., Turcksin, T., Loccufier, M., Chevalier, A., & Verstraten, T. (2026), \"Kinematic, kinetic, EMG and pressure data for daily life locomotion activities\", Version 2, Figshare Plus, https://doi.org/10.25452/figshare.plus.30294658.v2, and the companion data descriptor: Baetens et al. (2026), Scientific Data (https://doi.org/10.1038/s41597-026-08739-2).",
+  "DatasetDOI": "10.82901/nemar.nm001306"
 }
