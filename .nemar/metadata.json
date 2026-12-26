@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Kinematic, kinetic, EMG and pressure data for daily life locomotion activities",
-  "description": "Raw surface EMG subset of a locomotion study, containing continuous right-leg recordings from eight muscles with synchronized experimenter button markers. It comprises 156 BDF recordings from 19 participants, covering 80 locomotion runs (level gait, stairs, ramps, weighted sequences, balance board, plank obstacle and activity transitions) and 76 maximum voluntary contraction trials. Kinematics, kinetics and plantar pressure remain in the source Figshare Plus release.",
-  "methods_description": "Eight Cometa Pico bipolar sensors recorded the right tibialis anterior, medial and lateral gastrocnemius, vastus medialis and lateralis, rectus femoris, semitendinosus and biceps femoris at 1000 Hz. The Cometa Wave Plus receiver was synchronized via Vicon Lock Lab. Signals were converted to 24-bit BDF with amplified voltage divided by 1000 to recover skin-referred volts. Button pulses mark fine, rough and error segment events.",
+  "description": "This dataset is a raw EMG-only subset of a locomotion study, containing continuous right-leg surface EMG and synchronized experimenter button markers. It includes 156 BDF recordings from 19 participants, comprising 80 locomotion runs (level gait, stairs and ramps, weighted and obstacle sequences, and activity transitions) and 76 maximum voluntary contraction trials. Kinematics, kinetics and plantar pressure are available separately in the source release.",
+  "methods_description": "Eight Cometa Pico bipolar sensors recorded the right tibialis anterior, medial and lateral gastrocnemius, vastus medialis and lateralis, rectus femoris, semitendinosus and biceps femoris at 1000 Hz. The Cometa Wave Plus receiver was synchronized via Vicon Lock Lab. Signals were stored as 24-bit BDF files, with amplified voltage divided by 1000 to recover skin-referred volts. Experimenter button pulses mark fine, rough and error segments in the locomotion runs.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -73,7 +73,7 @@
     "emg"
   ],
   "sizes": [
-    "1.85 GB (158 files)"
+    "1.85 GB (157 files)"
   ],
   "formats": [
     ".bdf",
@@ -83,5 +83,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "fd0c818060b7804448796eb128dc701e2218612f909960c5f58dd30aaea1414b"
+  "source_hash": "f93cf1d139caba3c9de282fa6a6cc826e00fe8e46044c7dec14a9c4f291bed7f"
 }
