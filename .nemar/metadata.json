@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "Kinematic, kinetic, EMG and pressure data for daily life locomotion activities (EMG-only subset)",
-  "description": "A BIDS-formatted, EMG-only subset of a multimodal locomotion dataset containing continuous right-leg surface EMG from 19 participants. It includes 80 daily-life locomotion runs (level gait, stairs and ramps, added weight, transitions) and 76 maximum voluntary contraction trials, with synchronized experimenter button markers. Kinematics, kinetics and plantar pressure remain available in the source release.",
-  "methods_description": "Eight Cometa Pico bipolar sensors recorded surface EMG from right-leg muscles (tibialis anterior, medial and lateral gastrocnemius, vastus medialis and lateralis, rectus femoris, semitendinosus, biceps femoris) at 1000 Hz. The Cometa Wave Plus receiver was synchronized via Vicon Lock Lab. Raw recordings were converted to 24-bit BDF with events from button pulses marking fine segments, rough segments and errors.",
+  "title": "Kinematic, kinetic, EMG and pressure data for daily life locomotion activities",
+  "description": "Raw surface EMG subset of a locomotion study, containing continuous right-leg recordings from eight muscles with synchronized experimenter button markers. It comprises 156 BDF recordings from 19 participants, covering 80 locomotion runs (level gait, stairs, ramps, weighted sequences, balance board, plank obstacle and activity transitions) and 76 maximum voluntary contraction trials. Kinematics, kinetics and plantar pressure remain in the source Figshare Plus release.",
+  "methods_description": "Eight Cometa Pico bipolar sensors recorded the right tibialis anterior, medial and lateral gastrocnemius, vastus medialis and lateralis, rectus femoris, semitendinosus and biceps femoris at 1000 Hz. The Cometa Wave Plus receiver was synchronized via Vicon Lock Lab. Signals were converted to 24-bit BDF with amplified voltage divided by 1000 to recover skin-referred volts. Button pulses mark fine, rough and error segment events.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -42,7 +42,7 @@
       "term": "maximum voluntary contraction"
     },
     {
-      "term": "lower limb muscles"
+      "term": "lower limb"
     }
   ],
   "related_identifiers": [
@@ -83,5 +83,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "d0a27d3b814d82cad73584d80a22ec890d33bf3ded7cea7c3dcc65378f82739e"
+  "source_hash": "fd0c818060b7804448796eb128dc701e2218612f909960c5f58dd30aaea1414b"
 }
