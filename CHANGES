@@ -1,3 +1,10 @@
+1.0.6	2026-12-26
+  - Added a "Known signal limitations" section to README.md with the EMG sensor remarks from the upstream experiment notes (sub-11, sub-13, sub-14, sub-16).
+  - Marked all 8 channels of sub-14 locomotion run-02 as bad, following the data authors' advice not to use that EMG.
+  - Marked the rectus femoris channel of sub-11 locomotion run-03 and run-04 as bad because of persistent high-amplitude noise.
+  - Added status_description remarks for the other affected channels of sub-11, sub-13 and sub-16. No recordings changed.
+  - Regenerated the NeuralReport summary, whose bad channel fraction is now 0.0080 (10 of 1,248 channel entries).
+
 1.0.5	2026-12-26
   - Clarified the EMG-only scope, run conditions, marker counts and duration in README.md.
   - Quoted the Figshare Plus v2 ethics statement and documented participant_id.

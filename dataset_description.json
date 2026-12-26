@@ -17,7 +17,7 @@
       "CodeURL": "https://mne.tools/mne-bids/"
     }
   ],
-  "Version": "1.0.5",
+  "Version": "1.0.6",
   "EthicsApprovals": [
     "The medical ethics committee of Vrije Universiteit Brussel (VUB) approved the study and all participants signed an informed consent form declaring their data can be published in an open-access repository."
   ],

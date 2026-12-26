@@ -2,8 +2,8 @@ name	type	units	low_cutoff	high_cutoff	description	sampling_frequency	status	sta
 TA	EMG	uV	n/a	n/a	Cometa Pico wireless bipolar sEMG over right tibialis anterior	1000.0	good	n/a
 GM	EMG	uV	n/a	n/a	Cometa Pico wireless bipolar sEMG over right gastrocnemius medialis	1000.0	good	n/a
 GL	EMG	uV	n/a	n/a	Cometa Pico wireless bipolar sEMG over right gastrocnemius lateralis	1000.0	good	n/a
-VM	EMG	uV	n/a	n/a	Cometa Pico wireless bipolar sEMG over right vastus medialis	1000.0	good	n/a
+VM	EMG	uV	n/a	n/a	Cometa Pico wireless bipolar sEMG over right vastus medialis	1000.0	good	Upstream experiment notes: sensor 4 (vastus medialis) a bit loose
 VL	EMG	uV	n/a	n/a	Cometa Pico wireless bipolar sEMG over right vastus lateralis	1000.0	good	n/a
-RF	EMG	uV	n/a	n/a	Cometa Pico wireless bipolar sEMG over right rectus femoris	1000.0	good	n/a
+RF	EMG	uV	n/a	n/a	Cometa Pico wireless bipolar sEMG over right rectus femoris	1000.0	bad	Persistent high-amplitude 50 Hz and low-frequency noise in this recording, measured in the BDF signal; not mentioned in the upstream notes
 ST	EMG	uV	n/a	n/a	Cometa Pico wireless bipolar sEMG over right semitendinosus	1000.0	good	n/a
-BF	EMG	uV	n/a	n/a	Cometa Pico wireless bipolar sEMG over right biceps femoris	1000.0	good	n/a
+BF	EMG	uV	n/a	n/a	Cometa Pico wireless bipolar sEMG over right biceps femoris	1000.0	good	Upstream experiment notes: sensor 8 (biceps femoris) positioned a bit too laterally

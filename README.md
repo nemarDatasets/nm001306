@@ -38,6 +38,18 @@ Eight Cometa Pico bipolar sensors recorded the right tibialis anterior, medial a
 
 The 156 `RecordingDuration` values sum to 22.9453 hours. They measure elapsed time through the last sample. Each BDF ends on a whole-second boundary, for 22.9678 hours in total (22.97 hours rounded). Exclude end padding marked `BAD_ACQ_SKIP` when analyzing the signals.
 
+## Known signal limitations
+
+The source release includes experiment notes for each participant and a trial-level metadata table. Their EMG remarks for the converted participants are listed here and repeated in the `status_description` column of the affected channels tables.
+
+- **sub-14, locomotion run 02.** Some EMG sensors seem to have come loose, and the data authors do not recommend using the EMG from this recording. The notes do not say which sensors, so all 8 channels are marked `bad`.
+- **sub-11, all recordings.** Sensor 4 (vastus medialis) was a bit loose and sensor 8 (biceps femoris) was positioned a bit too laterally. The authors did not advise against using these data, so the channels stay `good` with the remark attached.
+- **sub-13 and sub-16, all recordings.** The skin under sensors 4–8 (vastus medialis, vastus lateralis, rectus femoris, semitendinosus and biceps femoris) was not shaved. These channels also stay `good` with the remark attached.
+
+One further problem is visible in the signals but not mentioned in those notes. The rectus femoris channel of sub-11 carries persistent high-amplitude 50 Hz and low-frequency noise in locomotion runs 03 and 04, and is marked `bad` in both.
+
+All signals are kept as recorded. `good` means that no exclusion was advised upstream and no such fault was marked here. It is not a guarantee that a channel is free of artifacts.
+
 ## Ethics
 
 The [Figshare Plus v2 record](https://doi.org/10.25452/figshare.plus.30294658.v2) states

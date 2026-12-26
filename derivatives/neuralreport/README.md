@@ -11,4 +11,4 @@ Automated signal quality and feasibility summary for `Kinematic, kinetic, EMG an
 - **Total Recording Duration**: 22.9678 hours
 - **Sampling Frequencies (Hz)**: 1000.0
 - **Channel Counts**: {'min': 8, 'max': 8, 'median': 8.0, 'unique': [8]}
-- **Bad Channel Fraction**: 0.0000
+- **Bad Channel Fraction**: 0.0080
