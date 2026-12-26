@@ -1,5 +1,5 @@
 {
-  "Name": "Kinematic, kinetic, EMG and pressure data for daily life locomotion activities (EMG-only subset)",
+  "Name": "Kinematic, kinetic, EMG and pressure data for daily life locomotion activities",
   "BIDSVersion": "1.9.0",
   "DatasetType": "raw",
   "License": "CC0-1.0",
@@ -7,7 +7,7 @@
     "Robben Baetens",
     "Tom Turcksin",
     "Mia Loccufier",
-    "Amélie Chevalier",
+    "Am\u00e9lie Chevalier",
     "Tom Verstraten"
   ],
   "GeneratedBy": [
@@ -17,7 +17,7 @@
       "CodeURL": "https://mne.tools/mne-bids/"
     }
   ],
-  "Version": "1.0.6",
+  "Version": "1.0.7",
   "EthicsApprovals": [
     "The medical ethics committee of Vrije Universiteit Brussel (VUB) approved the study and all participants signed an informed consent form declaring their data can be published in an open-access repository."
   ],

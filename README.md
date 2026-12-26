@@ -1,4 +1,4 @@
-# Kinematic, kinetic, EMG and pressure data for daily life locomotion activities (EMG-only subset)
+# Kinematic, kinetic, EMG and pressure data for daily life locomotion activities
 
 This raw EMG-only subset contains continuous right-leg surface EMG and synchronized experimenter markers from the locomotion study by Baetens et al. The 156 BDF recordings cover 19 participants, with 80 locomotion runs and 76 maximum voluntary contraction (MVC) trials. Kinematics, kinetics and plantar pressure are available separately in the source release.
 

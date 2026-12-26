@@ -1,3 +1,6 @@
+1.0.7	2026-12-26
+	- Restored Name and README title to the exact registered Figshare Plus v2 upstream title while keeping the EMG-only subset scope documented in README.
+
 1.0.6	2026-12-26
   - Added a "Known signal limitations" section to README.md with the EMG sensor remarks from the upstream experiment notes (sub-11, sub-13, sub-14, sub-16).
   - Marked all 8 channels of sub-14 locomotion run-02 as bad, following the data authors' advice not to use that EMG.
