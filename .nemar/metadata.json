@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Kinematic, kinetic, EMG and pressure data for daily life locomotion activities (EMG-only subset)",
-  "description": "This dataset provides continuous 1000 Hz right-leg surface electromyography (8 channels) from 19 healthy young adults performing 23 daily-life locomotion activities, plus isometric maximum voluntary contraction calibration trials. Activities include level walking at multiple speeds, jogging, stair and ramp negotiation, squats, sit-to-stand transitions, and disturbance conditions. It is the EMG-only BIDS-EMG subset of a larger multimodal release, and includes synchronized experimenter event and error markers.",
-  "methods_description": "Eight wireless Cometa Pico bipolar sEMG sensors with Ag/AgCl electrodes were placed on the right leg following SENIAM guidelines (TA, GM, GL, VM, VL, RF, ST, BF). Signals were recorded at 1000 Hz via a Cometa Wave Plus receiver synchronized through Vicon Lock Lab, scaled to microvolts, and converted to 24-bit BDF with MNE-BIDS. Experimenter segmentation and error pulses were recorded as events.",
+  "description": "This dataset provides continuous right-leg surface EMG recordings with synchronized experimenter button markers from 19 participants performing a range of daily-life locomotion activities, including level gait, stairs, ramps, weighted sequences and activity transitions. It also includes maximum voluntary contraction trials. It is the EMG-only BIDS conversion of a larger multimodal release that also contains kinematics, kinetics and plantar pressure.",
+  "methods_description": "Eight Cometa Pico bipolar sensors recorded the right tibialis anterior, medial and lateral gastrocnemius, vastus medialis and lateralis, rectus femoris, semitendinosus and biceps femoris at 1000 Hz. A Cometa Wave Plus receiver was synchronized through Vicon Lock Lab. Data were stored as 24-bit BDF files, with button pulses marking fine segments, rough segments and errors. Each participant completed four MVC trials and up to five locomotion runs.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -35,13 +35,10 @@
       "term": "gait"
     },
     {
-      "term": "lower limb"
-    },
-    {
       "term": "maximum voluntary contraction"
     },
     {
-      "term": "BIDS-EMG"
+      "term": "lower limb"
     }
   ],
   "related_identifiers": [
@@ -82,5 +79,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "bbb55f121434442a6044d1ae2c17c831cea17318edfc115fe8682c23f0779d35"
+  "source_hash": "3ab2a5c2eb3030a7d20d9c8d9396043169c23b840e8d3cdf4c8fc2d598adfed0"
 }
